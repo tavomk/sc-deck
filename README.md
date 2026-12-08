@@ -5,27 +5,30 @@
 <h1 align="center">SC·DECK</h1>
 
 <p align="center">
-  A touch button panel for <b>Star Citizen</b> on your tablet or phone.
+  <b>Your Star Citizen button panel, on the tablet or phone you already have.</b><br>
+  Like a Stream Deck, without buying any hardware.<br>
+  Free forever · Runs locally on your PC · Safe
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇ Download the latest version</b></a> · Windows 10/11 · English / Español
+  <a href="../../releases/latest"><b>⬇ Download the latest version</b></a> · Free · Windows 10/11 · English / Español
 </p>
 
 <p align="center">
-  <img src="docs/panel-tablet.png" alt="SC Deck on a tablet: Flight mode with a fixed column, a big Flight Ready button, Power and Landing groups, quantum travel, shield ring and ship status widgets, and a route note" width="820">
+  <img src="docs/hero.jpg" alt="SC Deck on a tablet in Flight mode, with a Flight Ready button, Power and Landing groups, the current ship, ship status and two rows of half-height buttons; next to it, a phone showing Mining mode" width="900">
 </p>
 
 ---
 
-## What is it?
+## Why SC Deck
 
-SC Deck turns any tablet or phone into a button panel for Star Citizen, like a Stream Deck without buying any hardware.
-
-- **On your PC** you install the SC Deck app. It receives your taps and sends them to the game as real key presses and mouse clicks.
-- **On your tablet or phone** you open a web page in the browser (Safari, Chrome…). There's no app to install.
-
-Build it however you like: a mode for each activity, your own buttons, your own keys and your own icons. And with the game's telemetry, the panel shows what's really going on in your ship.
+- **Free, forever.** No price, no subscription, no account.
+- **Local and safe.** Everything runs on your PC and your home WiFi: no cloud, no account, and your deck and game data stay on your PC (the only outside connection is the update check on GitHub). Each tablet or phone must be approved first, and keys are only sent while Star Citizen is the active window.
+- **No hardware to buy.** Install the app on your PC, open a web page on your tablet or phone, scan a QR code. That's it.
+- **It uses your keys.** SC Deck reads your Star Citizen bindings, so every button presses the key *you* use, and it knows when an action needs a long press or a double tap.
+- **It knows what's going on in your ship.** With the game's own telemetry, the LEDs show the real state of your landing gear, power or lights, and the panel switches between Ship and On foot by itself.
+- **It tells you what you're mining.** Point your scanner at a rock and the panel shows the ore, how many rocks and the rarity, with a sound for the ones you care about.
+- **It's yours.** Your modes, your layout, your icons, 15 themes or your own colors.
 
 ## Features
 
@@ -39,92 +42,85 @@ Build it however you like: a mode for each activity, your own buttons, your own 
 Point your scanner at a rock and the panel tells you **what ore it is, how many rocks and the rarity**.
 - Drag a box over the signature number once, hit **Test now**, done.
 - Knows all 26 ship-mining ores (4.10 values) plus salvage panels.
-- **Choose which ores alert you**, grouped by rarity. You get a chime on the panel (and vibration on Android); the others still show, silently.
+- **Alerts with sound:** 14 built-in sounds (ping, sonar, fanfare, jackpot…) or **your own** MP3/WAV/M4A. Pick a sound per rarity or per ore, or just a silent highlight. Vibration on Android.
+- The widget is readable on every theme, light ones included, with each rarity in its own color.
 - Reads only that small box, about twice a second, and only while Star Citizen is the active window. Screen reading only: no memory reading, no input automation. Text recognition (PaddleOCR) is built in, nothing to install.
 
 <p align="center">
-  <img src="docs/panel-mining.png" alt="Mining mode: the signature bar shows ×2 Quantainium, Legendary, 6,340; below, a mining mode switch, fire laser, power and module buttons, a slide-to-jettison control and character status" width="600">
-  <img src="docs/panel-phone.png" alt="The same Mining mode on a phone in portrait" width="190">
+  <img src="docs/mining.jpg" alt="Mining mode on a tablet: the signature bar shows ×2 Quantainium, Legendary, 6,340; below, a mining mode switch, fire laser, half-height module buttons, a Scan ping button repeating every 15 seconds, a slide-to-jettison control and character status" width="820">
 </p>
 
 ### 📡 Game telemetry <sup>beta</sup>
-SC Deck can read Star Citizen's own local telemetry. It's read-only: nothing is sent to the game this way.
+SC Deck reads Star Citizen's own local telemetry. It's read-only: nothing is sent to the game this way.
+- **Turn it on with one click** in **Settings › Game telemetry**. No terminal, no admin rights.
 - **Food and water** always in sight in the panel's top bar, turning amber and then red when they run low.
-- **LEDs show the real game state:** landing gear and VTOL (with deploying / retracting), lights, power, thrusters, shields, weapons, decoupled, cruise, quantum / mining / salvage / scan modes, doors and gimbal.
-- **Ship / On foot switches by itself**, and the panel shows the name of your ship.
-- Turn it on in **Settings › Game telemetry**: the one command you need is shown there, ready to copy.
-
-<p align="center">
-  <img src="docs/pc-telemetry.png" alt="Settings, Game telemetry: connected, Drake Cutlass Black" width="520">
-</p>
+- **LEDs show the real game state** of the toggles the game reports: landing gear and VTOL, lights, power, engines, shields and weapons power, decoupled, cruise, mining and scan modes…
+- **Ship / On foot switches by itself**, and the top bar shows your ship (only while you're in one).
+- Star Citizen 4.10 doesn't send shields, hull, quantum travel or location yet. The widgets for them are ready and will show up when 5.0 sends that data.
 
 ### 🧩 Widgets
-Put live game data next to your buttons, as a slim bar above the mode or as a block of any size:
-- **Mining signature**, **Character status** (food, water, oxygen, health), **Ship status** (shields, hull, hydrogen, quantum fuel), **Quantum travel** (destination, time left, distance), **Location** (place, jurisdiction, armistice, CrimeStat), **Current ship**, **Power triangle** and **Shield ring**.
+Put live game data next to your buttons, as a slim bar above the mode or as a block of any size: **Mining signature**, **Character status** (food, water, oxygen, health), **Ship status** (hydrogen, shields and weapons on/off, countermeasures), **Current ship** (name, maker, speed) and **Power triangle**.
+
+### ⌨️ Buttons that do what the game expects
+- Reads your `actionmaps.xml`, so every button uses **your** key even if you changed your controls. Change a key in the game and SC Deck picks it up by itself.
+- **Default keys and activation modes from the game files** (`Data.p4k`, read-only): actions you never rebound still show the right key, and an action that needs a long press (power, self destruct…) or a double tap gets exactly that.
+- **Key combos** (Ctrl, Alt, Shift + key) and **mouse** (left, right, middle, wheel, side buttons), mixed in one binding.
+- **Button types:** tap, hold (while touched or for a fixed time), on/off toggle, step sequence, and **repeat every X ms**: while touched, N times, or **tap to start / tap again to stop**. A running repeat keeps animating on every panel until you stop it. For example, a scan ping every 15 seconds while you fly over a field.
+- **Hold during:** keep a key or mouse button held while a repeat or a sequence runs.
+- **Dual function:** tap does one thing and hold does another.
 
 ### 🎚️ Control types
-Every button can look and feel different:
 - **Button** in 8 styles: card, 3D keycap, glass, octagon, outline, round, backlit or pill.
 - **Fader** and **switch** for on/off buttons, including a landing-gear lever with three lights.
 - **Confirm before sending:** slide to confirm, hold to confirm, guarded cover, arm & fire, or double tap. Self destruct and eject never fire by accident.
-
-### ⌨️ Uses your keys
-- Reads your `actionmaps.xml`, so every button uses **your** key even if you changed your controls. Change a key in the game and SC Deck picks it up by itself.
-- **Default keys from the game:** SC Deck reads the default bindings from the game files (`Data.p4k`, read-only), so actions you never rebound still show the right key.
-- **Key combos** (Ctrl, Alt, Shift + key) and **mouse** (left, right, middle, wheel, side buttons). Mix any keys with any number of mouse buttons in one binding.
-- **Button types:** tap, hold (while touched or for a fixed time), on/off toggle, step sequence, and **repeat every X ms** (while touched or N times).
-- **Hold during:** keep a key or mouse button held while a repeat or a sequence runs (for example, hold left click + wheel up × 5).
-- **Dual function:** tap does one thing and hold does another.
+- Every control type and style is previewed as a small working control you can try before picking it.
 
 ### 🧱 Free layout
 - Columns × rows grid, with buttons in different sizes.
+- **Half-height buttons:** a row of small buttons that takes half a row, so full buttons still fit below it. Great for countermeasures, modules or anything you press less.
 - **Vertical groups** that stack several buttons in one column, with an optional title.
 - **Sections**, separators, spacers and **notes** you can edit from the PC or the panel.
 - A **fixed column** on the left or right, and **floating buttons** anchored to 9 points of the screen.
-- **Pages** inside a mode: swipe or use the arrows.
-- Works on any screen: 8″ to 13″ tablets, phones in landscape or portrait, and ultrawide touch bars. The screen stays on while the panel is open.
+- **Pages** inside a mode: swipe or use the arrows. Move anything to another page in one click.
+- One compact top bar with the logo, modes, ship, food and water, so the buttons get the most room.
+- Works on any screen: 8″ to 13″ tablets, phones in landscape or portrait, and ultrawide touch bars.
 
 ### 💡 LEDs that stay in sync
 - On/off buttons show an LED. With telemetry it shows the real state; without it, pressing the key on your **keyboard** (for example N for the landing gear) still flips the panel's LED.
 - LEDs also stay in sync **between panels**: use a tablet and a phone and both show the same.
 
-### 🎨 Themes
-- **15 panel themes**, many inspired by ship manufacturers: SC Deck, Violet LED, Corporate blue, Industrial amber, Ivory and gold, Tactical green, Crimson, Neon pink, Hazard yellow, Freighter teal, Sky and white, Ancient bronze, Jade, Pioneer orange and White LED.
-- **Custom theme:** pick your own background, button, text and accent colors plus a font.
-- Adjust the **LED glow**, the **button corners** and an **accent color**. Give **each mode its own theme**, for example Mining in amber.
+### 🎨 Make it yours
+- **15 panel themes**, most of them inspired by ship manufacturers: SC Deck, Violet LED, Corporate blue, Industrial amber, Ivory and gold, Tactical green, Crimson, Neon pink, Hazard yellow, Freighter teal, Sky and white, Ancient bronze, Jade, Pioneer orange and White LED. Or a **custom theme** with your own colors and font.
+- **Details that combine with any theme:** button border, LED shape (circle, square, bar, diamond, ring), panel font, LED glow, corners and accent color. Give **each mode its own theme**, for example Mining in amber.
+- **Tap feedback:** a visual effect (ripple, glow, scan, hologram, ring, flash, LED chase, glitch), a short click sound and vibration on Android.
+- **~9,680 built-in icons** that work offline: 40 Star Citizen icons, Tabler and Game Icons. Search in English or Spanish, or **upload your own PNG or SVG**.
 
 <p align="center">
-  <img src="docs/panel-themes.png" alt="The same panel in the Neon pink, Industrial amber and Sky and white themes" width="900">
+  <img src="docs/themes.jpg" alt="The same deck in three themes: Neon pink in Flight mode, Industrial amber in Mining mode and the light Sky and white theme in Mining mode" width="900">
 </p>
-
-### 🖼️ Icons and look
-- **~9,680 built-in icons** that work offline: 40 Star Citizen icons, Tabler and Game Icons. Search in English or Spanish, or **upload your own PNG or SVG**.
-- For each button pick the color, icon size, text size, icon on top / on the left / icon only, alignment, and whether it shows the key.
 
 ### 🖥️ PC app
-- **My Deck:** an editor with a to-scale preview of any screen size. Undo/redo, copy buttons to another mode, reorder modes by dragging them.
-- **Mining:** set up the signature reader and choose your alerts.
+- **My Deck:** a visual editor with a to-scale preview of your own connected tablets and phones, or any screen size. Drag from the library or click a "＋" in any empty spot to add buttons, groups, widgets and notes. Undo/redo, copy buttons to another mode, reorder modes by dragging.
+- **Mining:** set up the signature reader, choose your alerts and sounds.
 - **Key mapping:** shows which key each action uses and warns about conflicts or unassigned actions.
 - **Log:** shows live what the panel sent and which key went to the game.
-- **Settings:** appearance, telemetry, language, backup (`.scdeck` files), administrator rights and the firewall rule.
+- **Settings:** appearance, tap feedback, telemetry, language, backup (`.scdeck` files), administrator rights and the firewall rule.
+- Every list has a search box: type part of an action, a key ("alt n") or a category.
 
 <p align="center">
-  <img src="docs/pc-my-deck.png" alt="My Deck editor on the PC, editing the Cruise button" width="820">
+  <img src="docs/pc-my-deck.jpg" alt="My Deck editor on the PC: modes and the add library on the left, a preview of the Flight mode for a connected iPad in the middle, and the Decoys button's look settings on the right" width="900">
 </p>
 
 <p align="center">
-  <img src="docs/pc-mining.png" alt="Mining page: reader on, reading Quantainium ×2, and the ore alerts grouped by rarity" width="410">
-  <img src="docs/pc-appearance.png" alt="Settings, Panel appearance with the 15 themes and the custom theme" width="410">
-</p>
-
-<p align="center">
-  <img src="docs/pc-icons.png" alt="Icon picker searching for missile" width="600">
+  <img src="docs/pc-themes.jpg" alt="Settings, Panel appearance with the 15 themes and the custom theme" width="445">
+  <img src="docs/pc-tap.jpg" alt="Settings, When you tap a button: sound, vibration and nine visual effects to try" width="445">
 </p>
 
 ### 🔒 Safe by design
 - Every new device must be **approved** on the PC before it can send keys, and you can see its IP.
 - Keys are only sent while **Star Citizen is the active window** (on by default), and system shortcuts (Windows key, Alt+Tab, Ctrl+Alt+Del…) are always blocked.
 - Importing a `.scdeck` shows which keys each button sends before applying it.
+- If Star Citizen runs **as administrator** and SC Deck doesn't, Windows silently drops the keys. SC Deck notices and offers to restart as administrator.
 
 ### 🔄 Updates itself
 On start, the app checks for new versions. It only installs **signed** updates, waits until you close Star Citizen, and keeps your Deck and settings. Panels reload by themselves.
@@ -146,20 +142,24 @@ On start, the app checks for new versions. It only installs **signed** updates, 
 5. Check **Key mapping**, then customize your Deck in **My Deck**. When you're done, click **Save and send to panels**.
 6. Optional: turn on **Settings › Game telemetry**, and set up the signature reader in **Mining**.
 
-To switch languages, go to **Settings › Language**. Each panel can also use the ES / EN toggle at the top.
+The language is set in **Settings › Language**. Panels follow it, or you can let each tablet or phone use its own system language.
 
 ## Troubleshooting
 
 | Problem | Fix |
 |---|---|
 | The panel won't connect | In Windows, the PC's network must be **Private**. Check the rule in **Settings › Windows › Create / repair rule**. Make sure both devices are on the same WiFi. |
-| I tap a button and the game doesn't react | If Star Citizen runs **as administrator**, SC Deck must too (**Settings › Windows**). Check in **Log** which key was sent, and in **Key mapping** that the action has a key. |
+| I tap a button and the game doesn't react | If a banner says Star Citizen runs **as administrator**, use **Restart as administrator**. Check in **Log** which key was sent, and in **Key mapping** that the action has a key. |
 | A button says "Unassigned" | That action has no key in your controls. Assign one in the game, or capture a key in **Key mapping** or on the button. |
-| Telemetry says "Waiting for the game…" | Run the command shown in **Settings › Game telemetry** once, then close and reopen the RSI launcher and the game. |
+| Telemetry says "Waiting for the game…" | Use **Turn on telemetry** in **Settings › Game telemetry**, then close and reopen the RSI launcher and the game. |
 | The signature reader doesn't read | Play in **borderless** window mode (fullscreen exclusive can't be captured), and in **Mining › Test now** check that the box fits the number. |
+| The iPad or iPhone screen goes to sleep | Tap the panel once after opening it: that's what lets it keep the screen on. If it still sleeps, set **Auto-Lock** to *Never* while you play. |
+| The home-screen icon shows the old logo | Remove the shortcut from the home screen and add it again. |
 | I want to move my Deck to another PC | **Settings › Export** creates a `.scdeck` file. On the other PC use **Import**. |
 
 ## FAQ
+
+**Is it free?** Yes, and it always will be. No ads, no account, no subscription.
 
 **Can I get banned?** SC Deck simulates a keyboard and mouse, like Stream Deck or VoiceAttack. It only reads configuration and log files, the game's own local telemetry and, for the signature reader, a small part of the screen. It doesn't touch the game process or its memory. Use it as a button shortcut, not to automate gameplay.
 
