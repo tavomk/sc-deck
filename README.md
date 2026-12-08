@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇ Download the latest version</b></a> · Free · Windows 10/11 · English / Español
+  <a href="../../releases/latest"><b>⬇ Download the latest version</b></a> · <a href="docs/GUIDE.md">📖 Step-by-step guide</a> · Free · Windows 10/11 · English / Español
 </p>
 
 <p align="center">
@@ -134,6 +134,8 @@ On start, the app checks for new versions. It only installs **signed** updates, 
 3. The installer creates the **firewall** rule so your tablet or phone can connect.
 
 ## Getting started
+
+> 📖 **New here?** Follow the step-by-step guide with screenshots: **[Your first panel](docs/GUIDE.md)** · [En español](docs/GUIA.md)
 
 1. Open **SC Deck** on the PC and go to **Connection**.
 2. Scan the **QR code** with your tablet or phone. It must be on the **same WiFi network** as the PC.
