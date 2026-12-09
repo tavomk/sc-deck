@@ -155,8 +155,6 @@ The language is set in **Settings › Language**. Panels follow it, or you can l
 | A button says "Unassigned" | That action has no key in your controls. Assign one in the game, or capture a key in **Key mapping** or on the button. |
 | Telemetry says "Waiting for the game…" | Use **Turn on telemetry** in **Settings › Game telemetry**, then close and reopen the RSI launcher and the game. |
 | The signature reader doesn't read | Play in **borderless** window mode (fullscreen exclusive can't be captured), and in **Mining › Test now** check that the box fits the number. |
-| The iPad or iPhone screen goes to sleep | Tap the panel once after opening it: that's what lets it keep the screen on. If it still sleeps, set **Auto-Lock** to *Never* while you play. |
-| The home-screen icon shows the old logo | Remove the shortcut from the home screen and add it again. |
 | I want to move my Deck to another PC | **Settings › Export** creates a `.scdeck` file. On the other PC use **Import**. |
 
 ## FAQ
