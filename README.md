@@ -23,7 +23,7 @@
 ## Why SC Deck
 
 - **Free, forever.** No price, no subscription, no account.
-- **Local and safe.** Everything runs on your PC and your home WiFi: no cloud, no account, and your deck and game data stay on your PC (the only outside connection is the update check on GitHub). Each tablet or phone must be approved first, and keys are only sent while Star Citizen is the active window.
+- **Local and safe.** Everything runs on your PC and your home WiFi: no cloud, no account, and your deck and game data stay on your PC (the only outside connections are the update check on GitHub and, from 0.7, the optional community data from UEX). Each tablet or phone must be approved first, and keys are only sent while Star Citizen is the active window.
 - **No hardware to buy.** Install the app on your PC, open a web page on your tablet or phone, scan a QR code. That's it.
 - **It uses your keys.** SC Deck reads your Star Citizen bindings, so every button presses the key *you* use, and it knows when an action needs a long press or a double tap.
 - **It knows what's going on in your ship.** With the game's own telemetry, the LEDs show the real state of your landing gear, power or lights, and the panel switches between Ship and On foot by itself.
@@ -59,7 +59,22 @@ SC Deck reads Star Citizen's own local telemetry. It's read-only: nothing is sen
 - Star Citizen 4.10 doesn't send shields, hull, quantum travel or location yet. The widgets for them are ready and will show up when 5.0 sends that data.
 
 ### 🧩 Widgets
-Put live game data next to your buttons, as a slim bar above the mode or as a block of any size: **Mining signature**, **Character status** (food, water, oxygen, health), **Ship status** (hydrogen, shields and weapons on/off, countermeasures), **Current ship** (name, maker, speed) and **Power triangle**.
+Put live game data next to your buttons, as a slim bar above the mode or as a block of any size: **Mining signature**, **Character status** (food, water, oxygen, health), **Ship status** (hydrogen, shields and weapons on/off, countermeasures), **Current ship** (name, maker, speed), **Power triangle**, **Where to sell** and **Active route**.
+
+### 💰 Market with community data (UEX)
+Data shared by the community at [uexcorp.space](https://uexcorp.space), on the panel and on the **Market** page of the PC app.
+
+<p align="center">
+  <img src="docs/market.jpg" alt="The Market: on the PC, Trade routes with the profit for each route and the chosen one step by step; on a tablet, the Active route widget on step 2 of 3 next to the buttons; on a phone, Laranite prices with where to sell and where to buy, each with how old it is" width="900">
+</p>
+
+- **Prices:** look up any commodity or ore and see where it sells for more and where it's cheapest to buy, by system.
+- **Trade routes:** what to buy where and where to sell it, with the profit for your cargo and budget. **Set one as your active route** and follow it step by step on every panel.
+- **Items and ships:** where to buy weapons, armor and components, and where to buy or rent a ship.
+- **Refinery:** the best refinery for your ore, and the refining methods compared.
+- **Where to sell** and **Active route** widgets for your panel.
+- **Every price shows how old it is** (green today, amber this week, red older). Data older than 30 days is hidden unless you ask for it, and odd prices are flagged.
+- Read-only and optional: turn it off in **Settings › Community prices (UEX)**. No account or token needed.
 
 ### ⌨️ Buttons that do what the game expects
 - Reads your `actionmaps.xml`, so every button uses **your** key even if you changed your controls. Change a key in the game and SC Deck picks it up by itself.
@@ -155,6 +170,8 @@ The language is set in **Settings › Language**. Panels follow it, or you can l
 | A button says "Unassigned" | That action has no key in your controls. Assign one in the game, or capture a key in **Key mapping** or on the button. |
 | Telemetry says "Waiting for the game…" | Use **Turn on telemetry** in **Settings › Game telemetry**, then close and reopen the RSI launcher and the game. |
 | The signature reader doesn't read | Play in **borderless** window mode (fullscreen exclusive can't be captured), and in **Mining › Test now** check that the box fits the number. |
+| The iPad or iPhone screen goes to sleep | Tap the panel once after opening it: that's what lets it keep the screen on. If it still sleeps, set **Auto-Lock** to *Never* while you play. |
+| The home-screen icon shows the old logo | Remove the shortcut from the home screen and add it again. |
 | I want to move my Deck to another PC | **Settings › Export** creates a `.scdeck` file. On the other PC use **Import**. |
 
 ## FAQ
@@ -171,6 +188,7 @@ The language is set in **Settings › Language**. Panels follow it, or you can l
 
 ## Credits
 
+- Market data: [UEX](https://uexcorp.space) — the Star Citizen trade database kept up to date by its community, read through its [public API](https://uexcorp.space/api/documentation/). Thanks to everyone who reports prices there. SC Deck isn't affiliated with UEX.
 - [Tabler Icons](https://tabler.io/icons) — Paweł Kuna — MIT
 - [Game Icons](https://game-icons.net) — Lorc, Delapouite and contributors — CC BY 3.0
 - Star Citizen icons drawn for SC Deck.
